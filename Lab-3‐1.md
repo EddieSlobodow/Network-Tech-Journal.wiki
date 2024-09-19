@@ -1,4 +1,4 @@
-The purpose of this lab was to create and understand ARP pings on linux and LAN networks.
+The purpose of this lab was to create and understand ARP pings on linux and LAN networks.`b`
 I had to use the command: sudo apt-get install arping
 in order to get ARP pings to work and then: sudo arping (ipaddress)
 in order to ping a neighbor computer. Figuring this out was frustrating and took some googling.
