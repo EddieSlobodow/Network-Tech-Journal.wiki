@@ -1,0 +1,4 @@
+This lab was about pinging various ip addresses on various networks and looking at the MAC addresses using Wireshark.<br>
+I didn't use any special commands for this lab other than just the basic ping command.<br>
+I had an issue where my pings to a neighboring computer weren't being received and after a while I discovered this was because one of the computers was using the Champlain Guest network and switching over to Champlain's main network solved the problem.<br>
+It seems like the main defining factor of (arp) is that it is happening locally to bind your ip address to your MAC address and is not something that is used across networks.
